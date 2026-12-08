@@ -5,7 +5,7 @@ const STATUS = { done:'Shipped', beta:'Beta', wip:'In progress' };
 const statusTag = s => `<span class="tag ${s === 'done' ? 'done' : 'wip'}">${STATUS[s] || s}</span>`;
 
 const APPS = {
-  about: { title:"About Me", icon:"user", w:520, h:440, html:() => `
+  about: { title:"About Me", icon:"user", w:540, h:500, html:() => `
     <div style="display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap">
       <img class="aboutpic" src="${esc(ME.photo)}" alt="Photo of ${esc(ME.name)}" width="104" height="104">
       <div style="flex:1;min-width:220px">
@@ -17,6 +17,11 @@ const APPS = {
     <p>PC hardware, systems programming, and building tools and utilities that make everyday computing better.</p>
     <h3>Right now</h3>
     <p>Polishing the betas of <a href="#" data-open="proj-glance">ScreenGlance</a>, a playful screen-time tracker for Windows, and <a href="#" data-open="proj-oled">OLED Split Taskbar</a> while wrapping up my final semester.</p>
+    <h3>Experience</h3>
+    <ul class="exp">${EXPERIENCE.map(x => `<li>
+      <div class="exphead"><b>${esc(x.role)}</b><small>${esc(x.dates)}</small></div>
+      <div class="exporg">${esc(x.org)} · ${esc(x.place)}</div>
+      <p>${esc(x.summary)}</p></li>`).join('')}</ul>
     <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
       <button class="xpbtn" type="button" data-open="projects">See my projects</button>
       <a class="xpbtn" href="${esc(ME.resume)}" target="_blank" rel="noopener">Open résumé</a>
@@ -40,12 +45,12 @@ const APPS = {
       </div>
     </div>` },
 
-  computer: { title:"System Properties", icon:"computer", w:460, h:400, html:() => `
+  computer: { title:"System Properties", icon:"computer", w:520, h:420, html:() => `
     <h2>Skills</h2>
     <p style="color:var(--muted)">Registered to: ${esc(ME.name)}</p>
     <dl class="props">${Object.entries(SKILLS).map(([k,v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
     <h3>Currently learning</h3>
-    <p>Rust, TypeScript, Docker and CI pipelines.</p>` },
+    <p>Docker.</p>` },
 
   resume: { title:"resume.pdf", icon:"doc", w:440, h:300, html:() => `
     <h2>Résumé</h2>

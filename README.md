@@ -31,7 +31,7 @@ the wallpaper code read a custom `wallpaper.jpg`). Any of these works:
 index.html          page markup; loads the stylesheet and scripts below
 404.html            "File not found" dialog GitHub Pages shows for missing pages (self-contained)
 css/style.css       all styles for the desktop, windows, taskbar, Start menu and game
-js/content.js       ME, PROJECTS, SKILLS: the site's text and links (edit content here)
+js/content.js       ME, PROJECTS, SKILLS, EXPERIENCE: the site's text and links (edit content here)
 js/icons.js         inline SVG/PNG icons, keyed by name
 js/apps.js          every window the desktop can open, including one per project
 js/sound.js         synthesized sound effects and volume state
@@ -59,7 +59,8 @@ and `openApp()`. Keep that order in `index.html` if you add a file.
   Command Prompt automatically.
 - **Add screenshots to a project:** put 1–3 images in `img/projects/<id>/` and list them in that project's
   `shots: [{ src, alt }]`. They show as thumbnails that open in a picture viewer (Previous/Next, arrow keys).
-- **Update the résumé:** replace `resume.pdf` (keep the name).
+- **Update the résumé:** replace `resume.pdf` (keep the name), then bring `SKILLS`, `EXPERIENCE` and the
+  project highlights in `js/content.js` in line with it.
 - **Change the wallpaper:** drop a photo named `wallpaper.jpg` next to `index.html` and it is pixelated the
   same way. Tune the look with `WALL = { pixel, levels, fps }` in `js/wallpaper.js`.
 - **Update the link preview:** replace `img/og-preview.png` (1200 × 630).

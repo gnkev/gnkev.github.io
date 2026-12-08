@@ -64,6 +64,11 @@ a:hover{color:#06307f}
 .file svg,.file img{width:44px;height:44px}
 .file:hover,.file:focus-visible{background:#e4ecfb;border-color:#b5c7ee;outline:none}
 .file small{color:var(--muted);font-size:11px}
+.exp{list-style:none;margin:0;padding:0}
+.exp li{margin:0 0 10px}
+.exphead{display:flex;justify-content:space-between;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
+.exphead small,.exporg{color:var(--muted);font-size:12px}
+.exp p{margin:2px 0 0}
 .aboutpic{width:104px;height:104px;flex:none;object-fit:cover;border:3px solid #fff;border-radius:6px;box-shadow:0 0 0 1px #9b9a8e,1px 2px 5px rgba(0,0,0,.3)}
 
 /* project screenshots + picture viewer */
@@ -87,7 +92,7 @@ a:hover{color:#06307f}
 .tag{display:inline-block;font-size:11px;padding:0 7px;border-radius:8px;margin-left:6px;vertical-align:2px}
 .tag.done{background:#dff3da;color:#1f5e17;border:1px solid #9fd394}
 .tag.wip{background:#fff1cc;color:#7a5200;border:1px solid #e9c46a}
-.props{display:grid;grid-template-columns:110px 1fr;gap:6px 12px;margin:0}
+.props{display:grid;grid-template-columns:minmax(80px,max-content) 1fr;gap:6px 12px;margin:0}
 .props dt{color:var(--muted)}
 .props dd{margin:0}
 .notepad{font-family:"Lucida Console",Consolas,monospace;font-size:13px;white-space:pre-wrap;margin:0}

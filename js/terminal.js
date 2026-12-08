@@ -12,7 +12,7 @@ function initTerm(box){
     help: () => ['Type a command and press Enter:','','  about:      who I am','  projects:   list my projects','  skills:     what I work with','  contact:    how to reach me','  open <id>:  open a project (e.g. open sysmon)','  play:       launch BlockDrop','  clear:      clear the screen','  exit:       close this window'],
     about: () => ['Kevin Guzman: CS senior at NJIT. I build Windows tools, overlays and backends.'],
     projects: () => ['Type "open <id>" to view one:', '', ...PROJECTS.map(p => `  ${(p.id + ':').padEnd(10)} ${p.name}${p.status !== 'done' ? ' (' + (STATUS[p.status] || '').toLowerCase() + ')' : ''}`)],
-    skills: () => Object.entries(SKILLS).map(([k,v]) => `  ${(k + ':').padEnd(11)} ${v}`),
+    skills: () => { const w = Math.max(...Object.keys(SKILLS).map(k => k.length)) + 1; return Object.entries(SKILLS).map(([k,v]) => `  ${(k + ':').padEnd(w)} ${v}`); },
     contact: () => [`  email:     ${ME.email}`, `  linkedin:  ${ME.linkedin}`, `  github:    ${ME.github}`],
     play: () => { openApp('game'); return ['Launching BlockDrop.exe...']; },
     whoami: () => ['guest (you have excellent taste in websites)'],
