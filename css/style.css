@@ -120,7 +120,7 @@ a:hover{color:#06307f}
   background:linear-gradient(180deg,#5cc85c 0%,var(--start-a) 20%,#37993a 60%,var(--start-b) 100%);box-shadow:inset -2px 0 4px rgba(0,0,0,.25)}
 #start:hover{filter:brightness(1.1)}
 #start[aria-expanded="true"]{filter:brightness(.9)}
-#start svg{width:22px;height:22px}
+#start img{width:24px;height:24px;image-rendering:pixelated;filter:drop-shadow(1px 1px 1px rgba(0,0,0,.4))}
 #tasks{flex:1;display:flex;gap:4px;padding:4px 6px;overflow:hidden}
 .task{display:flex;align-items:center;gap:6px;min-width:0;max-width:170px;flex:1 1 170px;padding:0 10px;border-radius:3px;border:1px solid #1a3f9e;
   background:linear-gradient(180deg,#4f8cf3,#2f6ae0);color:#fff;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -137,7 +137,8 @@ a:hover{color:#06307f}
 #startmenu.open{display:block;animation:pop .15s ease-out}
 .smhead{display:flex;align-items:center;gap:10px;padding:10px 12px;color:#fff;font-size:16px;font-weight:700;text-shadow:1px 1px 2px rgba(0,0,0,.5);
   background:linear-gradient(180deg,#1868e0,#3a83f2 60%,#1b5fd6)}
-.avatar{width:46px;height:46px;border-radius:4px;border:2px solid #fff;background:#f4f5fb;display:flex;align-items:center;justify-content:center}
+.avatar{width:46px;height:46px;flex:none;border-radius:4px;border:2px solid #fff;background:#f4f5fb;overflow:hidden}
+.avatar img{display:block;width:100%;height:100%;object-fit:cover}
 .smcols{display:flex}
 .smleft{flex:1;padding:6px}
 .smright{width:165px;background:#d3e5fa;border-left:1px solid #95bdee;padding:6px}
