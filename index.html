@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kevin Guzman — Portfolio</title>
+<meta name="description" content="Kevin Guzman — computer science student at NJIT building systems tools, backends and desktop apps.">
+<link rel="canonical" href="https://gnkev.github.io/">
+<meta name="theme-color" content="#0a5ce6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+<!-- link previews (LinkedIn, Discord, Slack, iMessage, X…) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kevin Guzman">
+<meta property="og:title" content="Kevin Guzman — Portfolio">
+<meta property="og:description" content="CS senior at NJIT building Windows tools, overlays, desktop apps and backends. Explore my projects on a retro desktop.">
+<meta property="og:url" content="https://gnkev.github.io/">
+<meta property="og:image" content="https://gnkev.github.io/img/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kevin Guzman's portfolio: a retro desktop with an About Me window over a pixelated mountain-lake wallpaper.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kevin Guzman — Portfolio">
+<meta name="twitter:description" content="CS senior at NJIT building Windows tools, overlays, desktop apps and backends.">
+<meta name="twitter:image" content="https://gnkev.github.io/img/og-preview.png">
+<meta name="twitter:image:alt" content="Kevin Guzman's portfolio: a retro desktop with an About Me window over a pixelated mountain-lake wallpaper.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h1 class="sr-only">Kevin Guzman — portfolio, styled as a retro desktop</h1>
+
+<div id="boot" role="button" tabindex="0" aria-label="Skip the boot screen">
+  <div class="bootpic" aria-hidden="true"><img src="img/boot-headshot.png" alt="" width="56" height="56"></div>
+  <div class="logo" style="display:flex;align-items:center;gap:14px"><span data-icon="mascot" style="width:48px;height:48px;display:inline-flex" aria-hidden="true"></span>Starting up<span>…</span></div>
+  <div class="bar" aria-hidden="true"><i><b></b></i></div>
+  <small>Click anywhere to skip</small>
+</div>
+
+<div id="off" role="dialog" aria-label="Shut down">
+  <div style="font-size:26px;font-weight:700">It's now safe to close this tab.</div>
+  <div>Thanks for stopping by. Or…</div>
+  <button class="xpbtn" id="reboot" type="button">Turn it back on</button>
+</div>
+
+<main id="desktop" aria-label="Desktop">
+  <canvas id="wall" aria-hidden="true"></canvas>
+  <div id="crt" aria-hidden="true"></div>
+  <nav id="icons" aria-label="Desktop icons"></nav>
+</main>
+
+<div id="startmenu" role="menu" aria-label="Start menu">
+  <div class="smhead">
+    <div class="avatar" aria-hidden="true" data-icon="mascot"></div>
+    Kevin Guzman
+  </div>
+  <div class="smcols">
+    <div class="smleft" id="smleft"></div>
+    <div class="smright" id="smright"></div>
+  </div>
+  <div class="smfoot">
+    <button type="button" id="logoff"><span data-icon="key" aria-hidden="true"></span>Restart</button>
+    <button type="button" id="shutdown"><span data-icon="power" aria-hidden="true"></span>Turn off</button>
+  </div>
+</div>
+
+<footer id="taskbar">
+  <button id="start" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="startmenu"><span data-icon="mascot" style="width:24px;height:24px;display:inline-flex" aria-hidden="true"></span>start</button>
+  <div id="tasks" role="toolbar" aria-label="Open windows"></div>
+  <div id="tray">
+    <a href="https://github.com/gnkev" target="_blank" rel="noopener" aria-label="GitHub profile" data-icon="githubWhite"></a>
+    <button type="button" data-open="contact" aria-label="Contact Kevin" title="Contact" data-icon="mail" style="display:flex;border:0;background:none;padding:0;cursor:pointer;width:16px;height:16px"></button>
+    <button type="button" id="mute" aria-pressed="false" aria-label="Mute sounds" style="display:flex;border:0;background:none;padding:0;cursor:pointer;color:#fff"></button>
+    <span class="clock" id="clock" aria-live="off"></span>
+  </div>
+</footer>
+
+<script src="js/content.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/apps.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/windows.js"></script>
+<script src="js/terminal.js"></script>
+<script src="js/blockdrop.js"></script>
+<script src="js/wallpaper.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

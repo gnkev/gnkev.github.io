@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File not found — Kevin Guzman</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{display:flex;align-items:center;justify-content:center;padding:16px;font:13px/1.5 Tahoma, Verdana, "Segoe UI", system-ui, sans-serif;color:#1b1b1b;
+  background:linear-gradient(180deg,#163480 0%,#4e84d6 55%,#f2c48a 100%)}
+.win{width:420px;max-width:100%;background:#ece9d8;border:3px solid #0842b6;border-top:0;border-radius:9px 9px 4px 4px;box-shadow:2px 4px 14px rgba(0,0,0,.4);animation:pop .18s ease-out}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:none;opacity:1}}
+.tbar{display:flex;align-items:center;gap:6px;height:30px;padding:0 4px 0 8px;border-radius:8px 8px 0 0;color:#fff;font-weight:700;text-shadow:1px 1px 1px rgba(0,0,0,.45);
+  background:linear-gradient(180deg,#3b8cff 0%,#0a5ce6 18%,#0753d6 60%,#0a5ce6 88%,#0646c2 100%)}
+.tbar span{flex:1}
+.x{width:22px;height:22px;border:1px solid #fff;border-radius:3px;background:linear-gradient(180deg,#f08a6a,#d6411e);display:flex;align-items:center;justify-content:center}
+.x svg{width:10px;height:10px}
+.body{display:flex;gap:14px;padding:18px 16px 8px}
+.body > svg{width:40px;height:40px;flex:none}
+h1{margin:0 0 6px;font-size:14px}
+p{margin:0 0 8px}
+code{font-family:"Lucida Console",Consolas,monospace;font-size:12px;word-break:break-all;background:#fff;border:1px solid #c9c5b2;padding:0 4px}
+.btns{display:flex;justify-content:flex-end;gap:8px;padding:8px 16px 16px;flex-wrap:wrap}
+.xpbtn{display:inline-flex;align-items:center;min-height:28px;padding:3px 14px;border:1px solid #003c74;border-radius:3px;
+  background:linear-gradient(180deg,#fff,#ece9d8 85%,#d8d2bd);color:#111;text-decoration:none}
+.xpbtn:hover,.xpbtn:focus-visible{box-shadow:inset 0 0 0 2px #f9c45c;outline:none}
+@media (prefers-reduced-motion:reduce){.win{animation:none}}
+</style>
+</head>
+<body>
+<main class="win" role="alertdialog" aria-labelledby="t" aria-describedby="d">
+  <div class="tbar" aria-hidden="true"><span>Error</span><div class="x"><svg viewBox="0 0 10 10"><path d="M1 1l8 8M9 1l-8 8" stroke="#fff" stroke-width="2"/></svg></div></div>
+  <div class="body">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#e2533a" stroke="#a5301b" stroke-width="2"/><path d="M16 16l16 16M32 16L16 32" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>
+    <div id="d">
+      <h1 id="t">File not found</h1>
+      <p>The page <code id="path">you asked for</code> could not be found. It may have been moved, renamed or sent to the Recycle Bin.</p>
+      <p>Check the spelling and try again, or head back to the desktop.</p>
+    </div>
+  </div>
+  <div class="btns">
+    <a class="xpbtn" href="https://github.com/gnkev" rel="noopener">GitHub</a>
+    <a class="xpbtn" href="/" id="home">Go to desktop</a>
+  </div>
+</main>
+<script>
+let p = location.pathname; try { p = decodeURIComponent(p); } catch {}
+document.getElementById('path').textContent = p;
+document.getElementById('home').focus();
+</script>
+</body>
+</html>
