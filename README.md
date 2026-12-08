@@ -40,7 +40,7 @@ js/terminal.js      the Command Prompt
 js/blockdrop.js     BlockDrop, the falling-blocks game
 js/wallpaper.js     the pixelated, dithered wallpaper
 js/main.js          Start menu, tray volume control, clock, boot and shutdown (loaded last)
-favicon.svg/.png    tab icon
+favicon.png         tab icon: my headshot, pixelated at 32 × 32 (plus img/favicon-16.png)
 img/headshot.jpg    my photo in About Me
 img/boot-headshot.png   56 × 56 pixelated, dithered version of it for the boot screen
 img/projects/<id>/  project screenshots, shown in each project window and its picture viewer
